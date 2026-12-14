@@ -1,0 +1,4 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+.admin-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}.admin-card{background:#fff;border:1px solid #dfe8e2;border-radius:16px;padding:20px;min-width:0}.admin-card h3{margin:0 0 16px}.admin-fields{display:grid;gap:14px}.admin-fields label{display:grid;gap:6px;font-size:14px;font-weight:700}.admin-fields input,.admin-fields select,.admin-fields textarea{width:100%;min-width:0;padding:10px;border:1px solid #b8c9bd;border-radius:7px;background:#fff;color:#1b2926;font:inherit;font-weight:400}.admin-card .inline-edit{margin:16px 0 0}.training-content+.training-content{margin-top:20px}
